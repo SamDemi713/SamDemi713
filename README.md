@@ -1,52 +1,82 @@
-# Hi, I'm Sam/Smajl Demirovic
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090e25,50:22204f,100:542d78&height=220&section=header&text=Sam%20Demirovic&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20-%20AI/ML%20-%20Cybersecurity&descSize=15&descAlignY=58" alt="Sam Demirovic">
+</p>
 
-Computer Science student at the College of Staten Island (CUNY)
-with a minor in Cybersecurity. Based in New York City.
+<p align="center">
+  Computer Science Student | Hardware Technician | NYC
+</p>
 
+## About Me
+
+- Computer Science at the College of Staten Island (CUNY)
+- Minor in Cybersecurity
 - Expected graduation: May 2028
-- Hardware Technician (College Assistant) at CSI
+- Hardware Technician (College Assistant)
 - Incoming CUNY Spring Forward Intern
-- Interested in Software Engineering, AI/ML, and Cybersecurity
 
-## Technical Skills
+## Technology Stack
 
-| Category | Technologies |
-|---|---|
-| Programming | C++, C, Python, JavaScript, TypeScript, Lua, Assembly |
-| Web Development | HTML, CSS, Bootstrap, REST APIs, JSON, DOM |
-| Developer Tools | Git, GitHub, VS Code, Visual Studio, GDB, MSYS2, PowerShell |
-| IT Infrastructure | KACE K1000, Hardware Deployment, IT Asset Management |
-| Cybersecurity | Kali Linux, Wireshark, Metasploitable |
-| Data Analysis | Excel, Power Query, Power BI, MATLAB |
-| Environments | VMware, Anaconda, Jupyter, Windows, Linux |
+### Programming Languages
+
+![Languages](https://skillicons.dev/icons?i=cpp,c,py,js,ts,lua&theme=dark)
+
+### Web Development
+
+![Web](https://skillicons.dev/icons?i=html,css,bootstrap&theme=dark)
+
+REST APIs · JSON · DOM Manipulation
+
+### Developer Tools
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,powershell,linux,windows&theme=dark)
+
+GDB · MSYS2 · VMware · Anaconda
+
+### IT, Cybersecurity & Data Analysis
+
+KACE K1000 · Wireshark · Kali Linux · Metasploitable
+
+Excel · Power Query · Power BI · MATLAB · Jupyter
 
 ## Professional Experience
 
-**Hardware Technician (College Assistant)**  
+**Hardware Technician (College Assistant)**
+
 College of Staten Island | Technology Services  
 July 2026 - Present
 
-- Hardware installation, replacement, and troubleshooting
+- Hardware installation, replacement and troubleshooting
 - IT asset management using KACE K1000
-- Data backups, system deployment, and domain connectivity
+- Data backups, system deployment and domain connectivity
 
 ## Currently Learning
 
-- Python, C++, Rust, and Data Structures & Algorithms
-- SQL, PostgreSQL, DBeaver, and pgAdmin
-- Docker, WSL, Node.js, and Postman
-- Artificial Intelligence, Machine Learning, and Ollama
+![Learning](https://skillicons.dev/icons?i=rust,docker,postgres,nodejs,postman&theme=dark)
 
-## Projects
+Python · C++ · Rust · Data Structures & Algorithms  
+SQL · PostgreSQL · DBeaver · pgAdmin  
+Docker · WSL · Node.js · Postman  
+Artificial Intelligence · Machine Learning · Ollama
 
-- [LeetCode Practice](https://github.com/SamDemi713/leetcode-practice)
-  - C++ problem-solving and algorithm practice.
-- [Web Development Projects](https://samdemi713.github.io/)
-  - HTML, Bootstrap, JavaScript, and REST API applications.
+## Featured Projects
+
+### Website Security Checker
+
+Website security analysis using REST APIs, Bootstrap
+and JavaScript. Currently in development.
+
+[GitHub Repository](https://github.com/SamDemi713/SamDemi713.github.io/tree/main/FinalProject)
+
+### LeetCode Practice
+
+C++ problem-solving, data structures and algorithms.
+
+[View Repository](https://github.com/SamDemi713/leetcode-practice)
 
 ## My GitHub Universe
 
 ![GitHub Universe](dist/github-cosmos.svg)
-## My GitHub Planet
 
-[![GitHub Planet](https://image.thum.io/get/width/1000/crop/500/noanimate/wait/8/https://githubplanet.dev/card.html?username=SamDemi713&fix=true)](https://githubplanet.dev/card.html?username=SamDemi713)
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090e25,50:22204f,100:542d78&height=100&section=footer" alt="">
+</p>
