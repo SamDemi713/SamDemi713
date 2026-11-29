@@ -1,4 +1,4 @@
-# Hi, I'm Sam Demirovic
+# Hi, I'm Sam/Smajl Demirovic
 
 Computer Science student at the College of Staten Island (CUNY), pursuing a minor in Cybersecurity.
 
