@@ -1,0 +1,607 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  viewBox="0 0 900 540"
+  width="100%"
+  height="540"
+  style="max-width: 900px; background-color: var(--color-bg); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; border-radius: 12px; overflow: hidden; border: 1px solid var(--color-card-border);"
+>
+  <style>
+    
+      :root {
+        --color-bg: #080C16;
+        --color-bg-secondary: #0B132B;
+        --color-card-bg: rgba(15, 23, 42, 0.72);
+        --color-card-border: rgba(148, 163, 184, 0.14);
+        --color-text-primary: #F8FAFC;
+        --color-text-secondary: #94A3B8;
+        --color-text-muted: #64748B;
+        --color-accent: #38BDF8;
+        --color-accent-glow: rgba(56, 189, 248, 0.35);
+        --color-orbit-line: rgba(148, 163, 184, 0.16);
+        --color-constellation-line: rgba(96, 165, 250, 0.22);
+        --color-grid-line: rgba(148, 163, 184, 0.08);
+        --color-star-dust: rgba(255, 255, 255, 0.75);
+        --color-radar-ring: rgba(56, 189, 248, 0.12);
+        --color-badge-bg: rgba(30, 41, 59, 0.7);
+        --color-sun-core: #FFFFFF;
+        --color-node-stroke: rgba(255, 255, 255, 0.4);
+      }
+    
+
+    .title-text {
+      font-size: 20px;
+      font-weight: 700;
+      fill: var(--color-text-primary);
+      letter-spacing: -0.02em;
+    }
+    .subtitle-text {
+      font-size: 12px;
+      fill: var(--color-text-secondary);
+      font-weight: 400;
+    }
+    .rank-badge {
+      fill: var(--color-accent);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .bullet-sep {
+      fill: var(--color-text-muted);
+    }
+    .metric-pill-bg {
+      fill: var(--color-badge-bg);
+      stroke: var(--color-card-border);
+      stroke-width: 1;
+    }
+    .metric-label {
+      font-size: 9px;
+      font-weight: 600;
+      fill: var(--color-text-muted);
+      letter-spacing: 0.08em;
+    }
+    .metric-val {
+      font-size: 11px;
+      font-weight: 700;
+      fill: var(--color-text-primary);
+    }
+    .legend-text {
+      font-size: 11px;
+      fill: var(--color-text-secondary);
+      font-weight: 500;
+    }
+    .legend-pct {
+      fill: var(--color-text-muted);
+      font-size: 10px;
+    }
+    .watermark-text {
+      font-size: 10px;
+      fill: var(--color-text-muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      letter-spacing: 0.04em;
+    }
+    .orbit-ring {
+      fill: none;
+      stroke: var(--color-orbit-line);
+      stroke-width: 1;
+    }
+    .constellation-edge {
+      stroke: var(--color-constellation-line);
+      stroke-width: 1;
+      stroke-dasharray: 2, 2;
+    }
+    .repo-label {
+      font-size: 11px;
+      font-weight: 600;
+      fill: var(--color-text-primary);
+    }
+    .repo-sub {
+      font-size: 9px;
+      fill: var(--color-text-muted);
+    }
+
+    /* Keyframe Animations (Native SVG / CSS) */
+    @keyframes comet-flight {
+      0% {
+        transform: translate(-140px, 30px) scale(0.6);
+        opacity: 0;
+      }
+      5% {
+        opacity: 0.95;
+      }
+      15% {
+        transform: translate(960px, 290px) scale(1);
+        opacity: 0;
+      }
+      100% {
+        transform: translate(960px, 290px) scale(1);
+        opacity: 0;
+      }
+    }
+
+    @keyframes stellar-pulse {
+      0%, 100% {
+        opacity: 0.22;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 0.55;
+        transform: scale(1.15);
+      }
+    }
+
+    @keyframes drift-float-a {
+      0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+      }
+      50% {
+        transform: translateY(-5px) rotate(1.5deg);
+      }
+    }
+
+    @keyframes drift-float-b {
+      0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+      }
+      50% {
+        transform: translateY(5px) rotate(-1.5deg);
+      }
+    }
+
+    @keyframes twinkle-glow {
+      0%, 100% {
+        opacity: 0.25;
+      }
+      50% {
+        opacity: 0.9;
+      }
+    }
+
+    @keyframes ufo-cruise {
+      0% {
+        transform: translate(-90px, 110px) rotate(3deg);
+        opacity: 0;
+      }
+      3% {
+        opacity: 0.95;
+      }
+      25% {
+        transform: translate(210px, 88px) rotate(-3deg);
+      }
+      50% {
+        transform: translate(510px, 120px) rotate(3deg);
+      }
+      75% {
+        transform: translate(810px, 90px) rotate(-2deg);
+      }
+      97% {
+        opacity: 0.95;
+      }
+      100% {
+        transform: translate(1030px, 112px) rotate(3deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes rocket-flight {
+      0% {
+        transform: translate(980px, 490px) rotate(-154deg) scale(0.48);
+        opacity: 0;
+      }
+      3% {
+        opacity: 0.75;
+      }
+      45% {
+        transform: translate(-140px, -50px) rotate(-154deg) scale(0.48);
+        opacity: 0.75;
+      }
+      46% {
+        opacity: 0;
+        transform: translate(-140px, -50px) rotate(-154deg) scale(0.48);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(-140px, -50px) rotate(-154deg) scale(0.48);
+      }
+    }
+
+    @keyframes satellite-orbit {
+      0% {
+        transform: translate(-90px, 185px) rotate(14deg) scale(0.55);
+        opacity: 0;
+      }
+      3% {
+        opacity: 0.82;
+      }
+      96% {
+        opacity: 0.82;
+      }
+      100% {
+        transform: translate(1010px, 255px) rotate(5deg) scale(0.55);
+        opacity: 0;
+      }
+    }
+
+    .ufo-scout {
+      opacity: 0;
+      pointer-events: none;
+      animation: ufo-cruise 12s linear infinite;
+    }
+
+    .spaceship-scout {
+      opacity: 0;
+      pointer-events: none;
+      animation: rocket-flight 22s linear infinite;
+    }
+
+    .satellite-probe {
+      opacity: 0;
+      pointer-events: none;
+      animation: satellite-orbit 16s linear infinite;
+    }
+
+    .comet-object {
+      opacity: 0;
+      pointer-events: none;
+      animation: comet-flight 14s cubic-bezier(0.2, 0.7, 0.4, 1) infinite 6s;
+    }
+
+    .pulsar-glow {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: stellar-pulse 4s ease-in-out infinite;
+    }
+
+    .drift-node-a {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: drift-float-a 8s ease-in-out infinite;
+    }
+
+    .drift-node-b {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: drift-float-b 10s ease-in-out infinite;
+    }
+
+    .star-twinkle-1 {
+      animation: twinkle-glow 3.5s ease-in-out infinite;
+    }
+
+    .star-twinkle-2 {
+      animation: twinkle-glow 5s ease-in-out infinite 2s;
+    }
+  </style>
+
+  
+    <defs>
+      <!-- Core Glow Filter -->
+      <filter id="stellar-glow" x="-50%" y="-50%" width="200%" height="200%">
+        <feGaussianBlur stdDeviation="3.5" result="coloredBlur" />
+        <feMerge>
+          <feMergeNode in="coloredBlur" />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+
+      <!-- Intense Nebula Glow Filter -->
+      <filter id="nebula-glow" x="-100%" y="-100%" width="300%" height="300%">
+        <feGaussianBlur stdDeviation="12" result="blur" />
+        <feMerge>
+          <feMergeNode in="blur" />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+
+      <!-- Soft Drop Shadow -->
+      <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="120%">
+        <feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity="0.25" flood-color="#000000" />
+      </filter>
+
+      <!-- Cosmic Core Radial Gradient -->
+      <radialGradient id="core-sun" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="var(--color-sun-core)" stop-opacity="1" />
+        <stop offset="35%" stop-color="var(--color-accent)" stop-opacity="0.95" />
+        <stop offset="70%" stop-color="#818CF8" stop-opacity="0.6" />
+        <stop offset="100%" stop-color="var(--color-accent)" stop-opacity="0" />
+      </radialGradient>
+
+      <!-- Background Ambient Glow -->
+      <radialGradient id="bg-nebula" cx="50%" cy="40%" r="60%">
+        <stop offset="0%" stop-color="var(--color-accent)" stop-opacity="0.12" />
+        <stop offset="50%" stop-color="#6366F1" stop-opacity="0.05" />
+        <stop offset="100%" stop-color="transparent" stop-opacity="0" />
+      </radialGradient>
+
+      <!-- Subtle Grid Pattern -->
+      <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="var(--color-grid-line)" stroke-width="0.75" />
+      </pattern>
+    </defs>
+  
+
+  <!-- Ambient Space Background Layer -->
+  <rect width="900" height="540" fill="var(--color-bg)" />
+  <rect width="900" height="540" fill="url(#bg-nebula)" />
+  <rect width="900" height="540" fill="url(#grid-pattern)" opacity="0.6" />
+
+  
+      
+    <g class="header-group" transform="translate(32, 28)">
+      <!-- Identity & Subtitle -->
+      <text x="0" y="24" class="title-text">Sam&apos;s GitHub Universe</text>
+      <text x="0" y="44" class="subtitle-text">
+        <tspan class="rank-badge">Computer Science Student</tspan>
+        <tspan class="bullet-sep"> • </tspan>
+        <tspan>Primary: HTML</tspan>
+        <tspan class="bullet-sep"> • </tspan>
+        <tspan>2 Repositories</tspan>
+      </text>
+
+      <!-- Metric Pills on the right (if enabled) -->
+      
+      <g transform="translate(496, 6)">
+        <!-- Stars Pill -->
+        <rect x="0" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
+        <text x="40" y="16" text-anchor="middle" class="metric-label">STARS</text>
+        <text x="40" y="30" text-anchor="middle" class="metric-val">★ 0</text>
+
+        <!-- Commits Pill -->
+        <rect x="88" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
+        <text x="128" y="16" text-anchor="middle" class="metric-label">COMMITS</text>
+        <text x="128" y="30" text-anchor="middle" class="metric-val">⚡ 105</text>
+
+        <!-- Forks Pill -->
+        <rect x="176" y="0" width="76" height="36" rx="8" class="metric-pill-bg" />
+        <text x="214" y="16" text-anchor="middle" class="metric-label">FORKS</text>
+        <text x="214" y="30" text-anchor="middle" class="metric-val">⑂ 0</text>
+
+        <!-- Languages Pill -->
+        <rect x="260" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
+        <text x="300" y="16" text-anchor="middle" class="metric-label">LANGUAGES</text>
+        <text x="300" y="30" text-anchor="middle" class="metric-val">❖ 4</text>
+      </g>
+      
+    </g>
+  
+      <g class="star-field" opacity="0.8"><circle cx="848.3" cy="499.2" r="1.2" fill="var(--color-star-dust)" opacity="0.66" class="star-twinkle-1" /><circle cx="168.2" cy="165.4" r="1.5" fill="var(--color-star-dust)" opacity="0.52"  /><circle cx="361.4" cy="206.6" r="1.6" fill="var(--color-star-dust)" opacity="0.54"  /><circle cx="37.8" cy="148.4" r="1.2" fill="var(--color-star-dust)" opacity="0.31"  /><circle cx="566.4" cy="349.6" r="1.0" fill="var(--color-star-dust)" opacity="0.26"  /><circle cx="862.2" cy="42.5" r="1.1" fill="var(--color-star-dust)" opacity="0.24"  /><circle cx="804.2" cy="157.9" r="0.9" fill="var(--color-star-dust)" opacity="0.67"  /><circle cx="344.1" cy="83.5" r="1.0" fill="var(--color-star-dust)" opacity="0.32" class="star-twinkle-1" /><circle cx="500.7" cy="183.1" r="1.4" fill="var(--color-star-dust)" opacity="0.72"  /><circle cx="609.0" cy="423.2" r="1.0" fill="var(--color-star-dust)" opacity="0.63"  /><circle cx="169.7" cy="455.4" r="1.6" fill="var(--color-star-dust)" opacity="0.49"  /><circle cx="97.5" cy="381.4" r="1.0" fill="var(--color-star-dust)" opacity="0.79" class="star-twinkle-2" /><circle cx="104.4" cy="109.2" r="1.5" fill="var(--color-star-dust)" opacity="0.75"  /><circle cx="346.2" cy="126.2" r="0.8" fill="var(--color-star-dust)" opacity="0.55"  /><circle cx="197.7" cy="399.0" r="1.7" fill="var(--color-star-dust)" opacity="0.25" class="star-twinkle-1" /><circle cx="137.0" cy="465.1" r="1.0" fill="var(--color-star-dust)" opacity="0.67"  /><circle cx="31.1" cy="65.6" r="1.6" fill="var(--color-star-dust)" opacity="0.59"  /><circle cx="236.0" cy="265.9" r="1.2" fill="var(--color-star-dust)" opacity="0.30"  /><circle cx="92.6" cy="331.7" r="1.1" fill="var(--color-star-dust)" opacity="0.32"  /><circle cx="660.5" cy="147.9" r="1.0" fill="var(--color-star-dust)" opacity="0.55"  /><circle cx="683.1" cy="328.0" r="1.6" fill="var(--color-star-dust)" opacity="0.52"  /><circle cx="794.5" cy="442.2" r="0.9" fill="var(--color-star-dust)" opacity="0.66" class="star-twinkle-1" /><circle cx="231.9" cy="229.3" r="1.5" fill="var(--color-star-dust)" opacity="0.30" class="star-twinkle-2" /><circle cx="634.0" cy="143.5" r="0.8" fill="var(--color-star-dust)" opacity="0.37"  /><circle cx="760.4" cy="100.1" r="1.7" fill="var(--color-star-dust)" opacity="0.51"  /><circle cx="579.9" cy="210.3" r="1.3" fill="var(--color-star-dust)" opacity="0.68"  /><circle cx="715.1" cy="210.7" r="1.6" fill="var(--color-star-dust)" opacity="0.63"  /><circle cx="640.4" cy="176.2" r="1.0" fill="var(--color-star-dust)" opacity="0.48"  /><circle cx="109.3" cy="423.2" r="1.6" fill="var(--color-star-dust)" opacity="0.61" class="star-twinkle-1" /><circle cx="761.6" cy="70.9" r="1.7" fill="var(--color-star-dust)" opacity="0.63"  /><circle cx="772.8" cy="87.6" r="1.5" fill="var(--color-star-dust)" opacity="0.41"  /><circle cx="567.6" cy="450.8" r="1.7" fill="var(--color-star-dust)" opacity="0.68"  /><circle cx="851.4" cy="367.1" r="1.0" fill="var(--color-star-dust)" opacity="0.66"  /><circle cx="228.7" cy="60.3" r="1.1" fill="var(--color-star-dust)" opacity="0.42" class="star-twinkle-2" /><circle cx="754.6" cy="354.8" r="1.2" fill="var(--color-star-dust)" opacity="0.33"  /><circle cx="738.2" cy="242.4" r="1.1" fill="var(--color-star-dust)" opacity="0.59" class="star-twinkle-1" /><circle cx="772.1" cy="419.2" r="1.6" fill="var(--color-star-dust)" opacity="0.67"  /><circle cx="158.9" cy="260.1" r="0.8" fill="var(--color-star-dust)" opacity="0.61"  /><circle cx="678.8" cy="300.1" r="1.7" fill="var(--color-star-dust)" opacity="0.44"  /><circle cx="457.3" cy="326.8" r="0.9" fill="var(--color-star-dust)" opacity="0.67"  /><circle cx="469.3" cy="114.9" r="1.5" fill="var(--color-star-dust)" opacity="0.52"  /><circle cx="847.3" cy="347.6" r="1.3" fill="var(--color-star-dust)" opacity="0.84"  /><circle cx="500.4" cy="434.2" r="1.3" fill="var(--color-star-dust)" opacity="0.53" class="star-twinkle-1" /><circle cx="862.1" cy="130.1" r="1.8" fill="var(--color-star-dust)" opacity="0.64"  /><circle cx="182.6" cy="467.7" r="1.7" fill="var(--color-star-dust)" opacity="0.31" class="star-twinkle-2" /><circle cx="255.1" cy="105.3" r="1.4" fill="var(--color-star-dust)" opacity="0.84"  /><circle cx="380.4" cy="120.7" r="1.0" fill="var(--color-star-dust)" opacity="0.48"  /><circle cx="29.9" cy="158.8" r="1.5" fill="var(--color-star-dust)" opacity="0.49"  /><circle cx="61.4" cy="159.1" r="1.3" fill="var(--color-star-dust)" opacity="0.76"  /><circle cx="298.2" cy="411.4" r="1.1" fill="var(--color-star-dust)" opacity="0.78" class="star-twinkle-1" /><circle cx="94.2" cy="486.3" r="1.0" fill="var(--color-star-dust)" opacity="0.63"  /><circle cx="127.4" cy="110.1" r="1.2" fill="var(--color-star-dust)" opacity="0.83"  /><circle cx="434.3" cy="368.4" r="1.8" fill="var(--color-star-dust)" opacity="0.32"  /><circle cx="236.1" cy="389.3" r="1.6" fill="var(--color-star-dust)" opacity="0.35"  /><circle cx="160.4" cy="130.7" r="1.6" fill="var(--color-star-dust)" opacity="0.23"  /><circle cx="799.2" cy="341.5" r="1.1" fill="var(--color-star-dust)" opacity="0.69" class="star-twinkle-2" /><circle cx="357.3" cy="483.0" r="1.2" fill="var(--color-star-dust)" opacity="0.71" class="star-twinkle-1" /><circle cx="380.7" cy="318.2" r="1.6" fill="var(--color-star-dust)" opacity="0.44"  /><circle cx="389.7" cy="436.3" r="1.6" fill="var(--color-star-dust)" opacity="0.32"  /><circle cx="296.6" cy="461.0" r="1.5" fill="var(--color-star-dust)" opacity="0.46"  /><circle cx="462.9" cy="48.2" r="0.8" fill="var(--color-star-dust)" opacity="0.82"  /><circle cx="645.0" cy="222.5" r="1.5" fill="var(--color-star-dust)" opacity="0.22"  /><circle cx="153.5" cy="318.8" r="1.0" fill="var(--color-star-dust)" opacity="0.30"  /><circle cx="46.3" cy="317.1" r="0.7" fill="var(--color-star-dust)" opacity="0.30" class="star-twinkle-1" /><circle cx="648.6" cy="237.2" r="1.5" fill="var(--color-star-dust)" opacity="0.28"  /><circle cx="811.6" cy="382.2" r="1.3" fill="var(--color-star-dust)" opacity="0.78"  /><circle cx="372.9" cy="96.7" r="1.0" fill="var(--color-star-dust)" opacity="0.81" class="star-twinkle-2" /><circle cx="619.4" cy="28.8" r="1.4" fill="var(--color-star-dust)" opacity="0.54"  /><circle cx="346.0" cy="41.4" r="0.8" fill="var(--color-star-dust)" opacity="0.52"  /><circle cx="801.9" cy="402.7" r="0.9" fill="var(--color-star-dust)" opacity="0.30"  /><circle cx="347.1" cy="81.5" r="1.4" fill="var(--color-star-dust)" opacity="0.25" class="star-twinkle-1" /><circle cx="279.6" cy="495.4" r="1.0" fill="var(--color-star-dust)" opacity="0.71"  /><circle cx="509.2" cy="139.9" r="1.6" fill="var(--color-star-dust)" opacity="0.58"  /><circle cx="84.6" cy="205.0" r="1.8" fill="var(--color-star-dust)" opacity="0.25"  /><circle cx="602.1" cy="127.6" r="1.6" fill="var(--color-star-dust)" opacity="0.33"  /><circle cx="412.7" cy="66.9" r="1.0" fill="var(--color-star-dust)" opacity="0.57"  /><circle cx="443.7" cy="50.0" r="0.7" fill="var(--color-star-dust)" opacity="0.69"  /><circle cx="524.4" cy="55.4" r="1.5" fill="var(--color-star-dust)" opacity="0.56" class="star-twinkle-1" /><circle cx="580.2" cy="142.5" r="1.3" fill="var(--color-star-dust)" opacity="0.56"  /><circle cx="634.6" cy="333.7" r="1.1" fill="var(--color-star-dust)" opacity="0.48"  /><circle cx="655.2" cy="76.8" r="0.6" fill="var(--color-star-dust)" opacity="0.72"  /><circle cx="630.9" cy="115.7" r="0.9" fill="var(--color-star-dust)" opacity="0.64"  /><circle cx="627.6" cy="116.5" r="1.0" fill="var(--color-star-dust)" opacity="0.60"  /><circle cx="780.6" cy="396.5" r="0.8" fill="var(--color-star-dust)" opacity="0.45"  /><circle cx="538.1" cy="383.4" r="1.2" fill="var(--color-star-dust)" opacity="0.55" class="star-twinkle-1" /><circle cx="127.1" cy="473.3" r="1.3" fill="var(--color-star-dust)" opacity="0.40"  /><circle cx="544.3" cy="153.1" r="1.7" fill="var(--color-star-dust)" opacity="0.63"  /><circle cx="313.9" cy="256.6" r="0.7" fill="var(--color-star-dust)" opacity="0.53"  /><circle cx="364.8" cy="61.0" r="1.5" fill="var(--color-star-dust)" opacity="0.40" class="star-twinkle-2" /><circle cx="218.5" cy="210.9" r="0.7" fill="var(--color-star-dust)" opacity="0.59"  />
+        <g transform="translate(699.8, 478.6)" opacity="0.4" class="star-twinkle-1">
+          <line x1="-4" y1="0" x2="4" y2="0" stroke="var(--color-star-dust)" stroke-width="0.75" />
+          <line x1="0" y1="-4" x2="0" y2="4" stroke="var(--color-star-dust)" stroke-width="0.75" />
+        </g>
+      
+        <g transform="translate(655.0, 154.8)" opacity="0.4" class="star-twinkle-2">
+          <line x1="-4" y1="0" x2="4" y2="0" stroke="var(--color-star-dust)" stroke-width="0.75" />
+          <line x1="0" y1="-4" x2="0" y2="4" stroke="var(--color-star-dust)" stroke-width="0.75" />
+        </g>
+      
+        <g transform="translate(320.7, 357.0)" opacity="0.4" class="star-twinkle-1">
+          <line x1="-4" y1="0" x2="4" y2="0" stroke="var(--color-star-dust)" stroke-width="0.75" />
+          <line x1="0" y1="-4" x2="0" y2="4" stroke="var(--color-star-dust)" stroke-width="0.75" />
+        </g>
+      
+        <g transform="translate(528.3, 242.7)" opacity="0.4" class="star-twinkle-2">
+          <line x1="-4" y1="0" x2="4" y2="0" stroke="var(--color-star-dust)" stroke-width="0.75" />
+          <line x1="0" y1="-4" x2="0" y2="4" stroke="var(--color-star-dust)" stroke-width="0.75" />
+        </g>
+      
+        <g transform="translate(682.3, 57.1)" opacity="0.4" class="star-twinkle-1">
+          <line x1="-4" y1="0" x2="4" y2="0" stroke="var(--color-star-dust)" stroke-width="0.75" />
+          <line x1="0" y1="-4" x2="0" y2="4" stroke="var(--color-star-dust)" stroke-width="0.75" />
+        </g>
+      
+        <g transform="translate(373.4, 292.1)" opacity="0.4" class="star-twinkle-2">
+          <line x1="-4" y1="0" x2="4" y2="0" stroke="var(--color-star-dust)" stroke-width="0.75" />
+          <line x1="0" y1="-4" x2="0" y2="4" stroke="var(--color-star-dust)" stroke-width="0.75" />
+        </g>
+      
+        <g transform="translate(423.0, 312.2)" opacity="0.4" class="star-twinkle-1">
+          <line x1="-4" y1="0" x2="4" y2="0" stroke="var(--color-star-dust)" stroke-width="0.75" />
+          <line x1="0" y1="-4" x2="0" y2="4" stroke="var(--color-star-dust)" stroke-width="0.75" />
+        </g>
+      
+        <g transform="translate(432.2, 309.3)" opacity="0.4" class="star-twinkle-2">
+          <line x1="-4" y1="0" x2="4" y2="0" stroke="var(--color-star-dust)" stroke-width="0.75" />
+          <line x1="0" y1="-4" x2="0" y2="4" stroke="var(--color-star-dust)" stroke-width="0.75" />
+        </g>
+      </g>
+      
+      <g class="comet-object" opacity="0.85">
+        <defs>
+          <linearGradient id="comet-tail" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="var(--color-accent)" stop-opacity="0" />
+            <stop offset="70%" stop-color="var(--color-accent)" stop-opacity="0.5" />
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1" />
+          </linearGradient>
+        </defs>
+        <line x1="0" y1="0" x2="60" y2="18" stroke="url(#comet-tail)" stroke-width="2" stroke-linecap="round" />
+        <circle cx="60" cy="18" r="3" fill="#FFFFFF" filter="url(#stellar-glow)" />
+      </g>
+    
+      
+      <g class="ufo-scout" opacity="0">
+        <ellipse cx="25" cy="12" rx="20" ry="5" fill="var(--color-accent)" opacity="0.35" filter="url(#stellar-glow)" />
+        <ellipse cx="25" cy="12" rx="18" ry="4" fill="#0F172A" stroke="var(--color-accent)" stroke-width="0.75" />
+        <path d="M 18 10 Q 25 3 32 10 Z" fill="url(#core-sun)" opacity="0.95" />
+        <circle cx="17" cy="12.5" r="1.1" fill="#38BDF8" />
+        <circle cx="25" cy="13" r="1.3" fill="#FBBF24" />
+        <circle cx="33" cy="12.5" r="1.1" fill="#34D399" />
+      </g>
+    
+      
+      <g class="spaceship-scout" opacity="0">
+        <polygon points="2,8 -24,5 -24,11" fill="#38BDF8" opacity="0.75" filter="url(#stellar-glow)" />
+        <polygon points="2,8 -14,6 -14,10" fill="#FFFFFF" opacity="0.9" />
+        <polygon points="2,14 -24,11 -24,17" fill="#38BDF8" opacity="0.75" filter="url(#stellar-glow)" />
+        <polygon points="2,14 -14,12 -14,16" fill="#FFFFFF" opacity="0.9" />
+        <polygon points="16,3 2,-4 -2,6" fill="#1E293B" stroke="#475569" stroke-width="0.6" />
+        <polygon points="16,19 2,26 -2,16" fill="#1E293B" stroke="#475569" stroke-width="0.6" />
+        <path d="M 38 11 L 18 5 L 0 6 L -2 11 L 0 16 L 18 17 Z" fill="#E2E8F0" stroke="#334155" stroke-width="0.8" />
+        <line x1="14" y1="6" x2="14" y2="16" stroke="#94A3B8" stroke-width="0.5" />
+        <line x1="24" y1="8" x2="24" y2="14" stroke="#94A3B8" stroke-width="0.5" />
+        <polygon points="27,11 20,8.5 15,11 20,13.5" fill="#0284C7" stroke="#38BDF8" stroke-width="0.6" />
+        <polygon points="25,11 21,9.5 18,11 21,12.5" fill="#BAE6FD" opacity="0.6" />
+        <circle cx="2" cy="-4" r="1.2" fill="#EF4444" />
+        <circle cx="2" cy="26" r="1.2" fill="#22C55E" />
+        <circle cx="38" cy="11" r="1.2" fill="#FFFFFF" />
+      </g>
+    
+      
+      <g class="satellite-probe" opacity="0">
+        <path d="M -5 -7 Q 0 -15 5 -7" fill="none" stroke="#E2E8F0" stroke-width="1.4" />
+        <line x1="0" y1="-11" x2="0" y2="-18" stroke="#94A3B8" stroke-width="0.8" />
+        <circle cx="0" cy="-18" r="1.4" fill="#EF4444" />
+        <line x1="-12" y1="0" x2="-8" y2="0" stroke="#94A3B8" stroke-width="1.2" />
+        <rect x="-34" y="-7" width="22" height="14" rx="1.5" fill="#0F172A" stroke="#38BDF8" stroke-width="0.7" />
+        <line x1="-27" y1="-7" x2="-27" y2="7" stroke="#38BDF8" stroke-width="0.4" stroke-opacity="0.8" />
+        <line x1="-20" y1="-7" x2="-20" y2="7" stroke="#38BDF8" stroke-width="0.4" stroke-opacity="0.8" />
+        <line x1="-34" y1="0" x2="-12" y2="0" stroke="#38BDF8" stroke-width="0.4" stroke-opacity="0.8" />
+        <line x1="8" y1="0" x2="12" y2="0" stroke="#94A3B8" stroke-width="1.2" />
+        <rect x="12" y="-7" width="22" height="14" rx="1.5" fill="#0F172A" stroke="#38BDF8" stroke-width="0.7" />
+        <line x1="19" y1="-7" x2="19" y2="7" stroke="#38BDF8" stroke-width="0.4" stroke-opacity="0.8" />
+        <line x1="26" y1="-7" x2="26" y2="7" stroke="#38BDF8" stroke-width="0.4" stroke-opacity="0.8" />
+        <line x1="12" y1="0" x2="34" y2="0" stroke="#38BDF8" stroke-width="0.4" stroke-opacity="0.8" />
+        <polygon points="-8,-6 8,-6 13,0 8,6 -8,6 -13,0" fill="#D97706" stroke="#F59E0B" stroke-width="0.8" />
+        <polygon points="-6,-4 6,-4 10,0 6,4 -6,4 -10,0" fill="#F59E0B" opacity="0.9" />
+        <circle cx="0" cy="6" r="2.2" fill="#0F172A" stroke="#94A3B8" stroke-width="0.6" />
+        <circle cx="0" cy="6" r="1.1" fill="#38BDF8" />
+      </g>
+    
+      <g class="orbits">
+          <circle
+            cx="450"
+            cy="280"
+            r="85"
+            class="orbit-ring"
+            
+            opacity="0.50"
+          />
+        </g>
+      <g class="constellations" opacity="0.6"></g>
+      
+      <g class="central-core" transform="translate(450, 280)">
+        <!-- Outer Gravitational Aura (Pulsating) -->
+        <circle cx="0" cy="0" r="46" fill="url(#core-sun)" opacity="0.25" filter="url(#stellar-glow)" class="pulsar-glow" />
+        <circle cx="0" cy="0" r="28" fill="url(#core-sun)" opacity="0.5" />
+        <!-- Core Body -->
+        
+        <defs>
+          <clipPath id="core-avatar-clip-450">
+            <circle cx="0" cy="0" r="18" />
+          </clipPath>
+        </defs>
+        <image
+          href="data:image/png;base64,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"
+          xlink:href="data:image/png;base64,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"
+          x="-18"
+          y="-18"
+          width="36"
+          height="36"
+          clip-path="url(#core-avatar-clip-450)"
+          preserveAspectRatio="xMidYMid slice"
+        />
+        <circle cx="0" cy="0" r="18" fill="none" stroke="var(--color-sun-core)" stroke-width="1.5" opacity="0.7" />
+      
+      </g>
+    
+      <g class="planet-nodes">
+        <g class="">
+          <g transform="translate(528.29, 313.1)">
+            <circle cx="0" cy="0" r="14.2" fill="none" stroke="#e34c26" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
+            
+            
+            <circle cx="0" cy="0" r="10.2" fill="#e34c26" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="8.2" fill="#e34c26" />
+            <circle cx="0" cy="0" r="2.8699999999999997" fill="#FFFFFF" opacity="0.6" />
+          </g>
+
+          <!-- Typographic Label -->
+          <g transform="translate(542.3, 324.0)">
+            <text
+              x="0"
+              y="0"
+              text-anchor="start"
+              class="repo-label"
+            >
+              SamDemi713.githu…
+            </text>
+            <text
+              x="0"
+              y="11"
+              text-anchor="start"
+              class="repo-sub"
+            >
+              HTML
+            </text>
+          </g>
+        </g>
+      
+        <g class="drift-node-a">
+          <g transform="translate(131.7, 143.6)">
+            
+            <circle cx="0" cy="0" r="8.4" fill="none" stroke="var(--color-text-muted)" stroke-width="0.6" stroke-dasharray="2, 2" opacity="0.4" />
+            
+            <circle cx="0" cy="0" r="7.4" fill="#f34b7d" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="5.4" fill="#f34b7d" />
+            <circle cx="0" cy="0" r="1.89" fill="#FFFFFF" opacity="0.6" />
+          </g>
+
+          <!-- Typographic Label -->
+          <g transform="translate(131.7, 163.0)">
+            <text
+              x="0"
+              y="0"
+              text-anchor="middle"
+              class="repo-label"
+            >
+              leetcode-practice
+            </text>
+            <text
+              x="0"
+              y="11"
+              text-anchor="middle"
+              class="repo-sub"
+            >
+              C++
+            </text>
+          </g>
+        </g>
+      </g>
+      
+    <g class="footer-group">
+      <!-- Spectrum Bar -->
+      <rect x="32.0" y="502" width="496.6" height="6" rx="2" fill="#e34c26" /><rect x="530.1" y="502" width="186.4" height="6" rx="2" fill="#f34b7d" /><rect x="718.0" y="502" width="143.0" height="6" rx="2" fill="#f1e05a" /><rect x="862.5" y="502" width="10.0" height="6" rx="2" fill="#663399" />
+
+      <!-- Legend Items -->
+      
+        <g transform="translate(32.0, 520)">
+          <circle cx="4" cy="4" r="4" fill="#e34c26" />
+          <text x="14" y="8" class="legend-text">HTML <tspan class="legend-pct">59.4%</tspan></text>
+        </g>
+      
+        <g transform="translate(122.0, 520)">
+          <circle cx="4" cy="4" r="4" fill="#f34b7d" />
+          <text x="14" y="8" class="legend-text">C++ <tspan class="legend-pct">22.3%</tspan></text>
+        </g>
+      
+        <g transform="translate(212.0, 520)">
+          <circle cx="4" cy="4" r="4" fill="#f1e05a" />
+          <text x="14" y="8" class="legend-text">JavaScript <tspan class="legend-pct">17.1%</tspan></text>
+        </g>
+      
+        <g transform="translate(337.0, 520)">
+          <circle cx="4" cy="4" r="4" fill="#663399" />
+          <text x="14" y="8" class="legend-text">CSS <tspan class="legend-pct">1.2%</tspan></text>
+        </g>
+      
+
+      <!-- Octo-Orbit Brand / Telemetry Timestamp on the right -->
+      <g transform="translate(868, 524)">
+        <text x="0" y="0" text-anchor="end" class="watermark-text">
+          ✦ github-profile-orbit • 2026-11-29
+        </text>
+      </g>
+    </g>
+  
+    
+</svg>
