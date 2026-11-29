@@ -1,0 +1,38 @@
+name: Update GitHub Universe
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  visualize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate Universe
+        uses: NiconiKimg/github-profile-orbit@01bc729a8f4e7bf8a005d4df2f7400712269c231
+        with:
+          username: SamDemi713
+          token: ${{ secrets.GITHUB_TOKEN }}
+          template: space
+          theme: dark
+          role: "Computer Science Student"
+          custom_title: "Sam's GitHub Universe"
+          output_path: dist/github-cosmos.svg
+          exclude_repositories: SamDemi713
+          show_animations: true
+          show_orbits: true
+          show_constellations: true
+          show_comet: true
+          show_ufo: true
+          show_spaceship: true
+          show_satellite: true
+          auto_commit: true
