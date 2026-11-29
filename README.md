@@ -43,3 +43,6 @@ July 2026 - Present
   - C++ problem-solving and algorithm practice.
 - [Web Development Projects](https://samdemi713.github.io/)
   - HTML, Bootstrap, JavaScript, and REST API applications.
+## My GitHub Universe
+
+![GitHub Universe](dist/github-cosmos.svg)
