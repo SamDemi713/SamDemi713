@@ -35,4 +35,12 @@ jobs:
           show_ufo: true
           show_spaceship: true
           show_satellite: true
-          auto_commit: true
+          auto_commit: false
+
+      - name: Save Universe
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/github-cosmos.svg
+          git diff --cached --quiet || git commit -m "Update GitHub Universe"
+          git push
