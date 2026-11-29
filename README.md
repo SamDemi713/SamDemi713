@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090e25,50:22204f,100:542d78&height=220&section=header&text=Sam%20Demirovic&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20-%20AI/ML%20-%20Cybersecurity&descSize=15&descAlignY=58" alt="Sam/Smajl Demirovic">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090e25,50:22204f,100:542d78&height=220&section=header&text=Sam/Smajl%20Demirovic&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20-%20AI/ML%20-%20Cybersecurity&descSize=15&descAlignY=58" alt="Sam/Smajl Demirovic">
 </p>
 
 <p align="center">
