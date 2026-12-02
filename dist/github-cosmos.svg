@@ -349,7 +349,7 @@
         <!-- Commits Pill -->
         <rect x="88" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
         <text x="128" y="16" text-anchor="middle" class="metric-label">COMMITS</text>
-        <text x="128" y="30" text-anchor="middle" class="metric-val">⚡ 158</text>
+        <text x="128" y="30" text-anchor="middle" class="metric-val">⚡ 204</text>
 
         <!-- Forks Pill -->
         <rect x="176" y="0" width="76" height="36" rx="8" class="metric-pill-bg" />
@@ -570,35 +570,35 @@
       
     <g class="footer-group">
       <!-- Spectrum Bar -->
-      <rect x="32.0" y="502" width="470.7" height="6" rx="2" fill="#e34c26" /><rect x="504.2" y="502" width="218.2" height="6" rx="2" fill="#f1e05a" /><rect x="723.9" y="502" width="140.4" height="6" rx="2" fill="#f34b7d" /><rect x="865.8" y="502" width="7.5" height="6" rx="2" fill="#663399" />
+      <rect x="32.0" y="502" width="468.2" height="6" rx="2" fill="#e34c26" /><rect x="501.7" y="502" width="209.0" height="6" rx="2" fill="#f1e05a" /><rect x="712.2" y="502" width="121.2" height="6" rx="2" fill="#f34b7d" /><rect x="834.9" y="502" width="37.6" height="6" rx="2" fill="#663399" />
 
       <!-- Legend Items -->
       
         <g transform="translate(32.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#e34c26" />
-          <text x="14" y="8" class="legend-text">HTML <tspan class="legend-pct">56.3%</tspan></text>
+          <text x="14" y="8" class="legend-text">HTML <tspan class="legend-pct">56%</tspan></text>
         </g>
       
         <g transform="translate(122.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#f1e05a" />
-          <text x="14" y="8" class="legend-text">JavaScript <tspan class="legend-pct">26.1%</tspan></text>
+          <text x="14" y="8" class="legend-text">JavaScript <tspan class="legend-pct">25%</tspan></text>
         </g>
       
         <g transform="translate(247.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#f34b7d" />
-          <text x="14" y="8" class="legend-text">C++ <tspan class="legend-pct">16.8%</tspan></text>
+          <text x="14" y="8" class="legend-text">C++ <tspan class="legend-pct">14.5%</tspan></text>
         </g>
       
         <g transform="translate(337.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#663399" />
-          <text x="14" y="8" class="legend-text">CSS <tspan class="legend-pct">0.9%</tspan></text>
+          <text x="14" y="8" class="legend-text">CSS <tspan class="legend-pct">4.5%</tspan></text>
         </g>
       
 
       <!-- Octo-Orbit Brand / Telemetry Timestamp on the right -->
       <g transform="translate(868, 524)">
         <text x="0" y="0" text-anchor="end" class="watermark-text">
-          ✦ github-profile-orbit • 2026-12-01
+          ✦ github-profile-orbit • 2026-12-02
         </text>
       </g>
     </g>
