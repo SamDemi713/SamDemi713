@@ -333,9 +333,9 @@
       <text x="0" y="44" class="subtitle-text">
         <tspan class="rank-badge">Computer Science Student</tspan>
         <tspan class="bullet-sep"> • </tspan>
-        <tspan>Primary: HTML</tspan>
+        <tspan>Primary: Jupyter Notebook</tspan>
         <tspan class="bullet-sep"> • </tspan>
-        <tspan>2 Repositories</tspan>
+        <tspan>3 Repositories</tspan>
       </text>
 
       <!-- Metric Pills on the right (if enabled) -->
@@ -349,7 +349,7 @@
         <!-- Commits Pill -->
         <rect x="88" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
         <text x="128" y="16" text-anchor="middle" class="metric-label">COMMITS</text>
-        <text x="128" y="30" text-anchor="middle" class="metric-val">⚡ 213</text>
+        <text x="128" y="30" text-anchor="middle" class="metric-val">⚡ 217</text>
 
         <!-- Forks Pill -->
         <rect x="176" y="0" width="76" height="36" rx="8" class="metric-pill-bg" />
@@ -359,7 +359,7 @@
         <!-- Languages Pill -->
         <rect x="260" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
         <text x="300" y="16" text-anchor="middle" class="metric-label">LANGUAGES</text>
-        <text x="300" y="30" text-anchor="middle" class="metric-val">❖ 4</text>
+        <text x="300" y="30" text-anchor="middle" class="metric-val">❖ 5</text>
       </g>
       
     </g>
@@ -507,11 +507,11 @@
       <g class="planet-nodes">
         <g class="">
           <g transform="translate(528.29, 313.1)">
-            <circle cx="0" cy="0" r="14.2" fill="none" stroke="#e34c26" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
+            <circle cx="0" cy="0" r="14.2" fill="none" stroke="#DA5B0B" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
-            <circle cx="0" cy="0" r="10.2" fill="#e34c26" opacity="0.25" filter="url(#stellar-glow)" />
-            <circle cx="0" cy="0" r="8.2" fill="#e34c26" />
+            <circle cx="0" cy="0" r="10.2" fill="#DA5B0B" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="8.2" fill="#DA5B0B" />
             <circle cx="0" cy="0" r="2.8699999999999997" fill="#FFFFFF" opacity="0.6" />
           </g>
 
@@ -523,12 +523,43 @@
               text-anchor="start"
               class="repo-label"
             >
-              SamDemi713.githu…
+              network-threat-i…
             </text>
             <text
               x="0"
               y="11"
               text-anchor="start"
+              class="repo-sub"
+            >
+              Jupyter Notebook
+            </text>
+          </g>
+        </g>
+      
+        <g class="">
+          <g transform="translate(371.71, 246.9)">
+            <circle cx="0" cy="0" r="14.2" fill="none" stroke="#e34c26" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
+            
+            
+            <circle cx="0" cy="0" r="10.2" fill="#e34c26" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="8.2" fill="#e34c26" />
+            <circle cx="0" cy="0" r="2.8699999999999997" fill="#FFFFFF" opacity="0.6" />
+          </g>
+
+          <!-- Typographic Label -->
+          <g transform="translate(357.7, 240.0)">
+            <text
+              x="0"
+              y="0"
+              text-anchor="end"
+              class="repo-label"
+            >
+              SamDemi713.githu…
+            </text>
+            <text
+              x="0"
+              y="11"
+              text-anchor="end"
               class="repo-sub"
             >
               HTML
@@ -570,28 +601,33 @@
       
     <g class="footer-group">
       <!-- Spectrum Bar -->
-      <rect x="32.0" y="502" width="473.2" height="6" rx="2" fill="#e34c26" /><rect x="506.7" y="502" width="205.7" height="6" rx="2" fill="#f1e05a" /><rect x="713.8" y="502" width="119.5" height="6" rx="2" fill="#f34b7d" /><rect x="834.9" y="502" width="36.8" height="6" rx="2" fill="#663399" />
+      <rect x="32.0" y="502" width="795.0" height="6" rx="2" fill="#DA5B0B" /><rect x="828.5" y="502" width="23.4" height="6" rx="2" fill="#e34c26" /><rect x="853.4" y="502" width="10.0" height="6" rx="2" fill="#f1e05a" /><rect x="865.0" y="502" width="5.9" height="6" rx="2" fill="#f34b7d" /><rect x="872.3" y="502" width="1.7" height="6" rx="2" fill="#663399" />
 
       <!-- Legend Items -->
       
         <g transform="translate(32.0, 520)">
+          <circle cx="4" cy="4" r="4" fill="#DA5B0B" />
+          <text x="14" y="8" class="legend-text">Jupyter Notebook <tspan class="legend-pct">95.1%</tspan></text>
+        </g>
+      
+        <g transform="translate(205.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#e34c26" />
-          <text x="14" y="8" class="legend-text">HTML <tspan class="legend-pct">56.6%</tspan></text>
+          <text x="14" y="8" class="legend-text">HTML <tspan class="legend-pct">2.8%</tspan></text>
         </g>
       
-        <g transform="translate(122.0, 520)">
+        <g transform="translate(295.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#f1e05a" />
-          <text x="14" y="8" class="legend-text">JavaScript <tspan class="legend-pct">24.6%</tspan></text>
+          <text x="14" y="8" class="legend-text">JavaScript <tspan class="legend-pct">1.2%</tspan></text>
         </g>
       
-        <g transform="translate(247.0, 520)">
+        <g transform="translate(420.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#f34b7d" />
-          <text x="14" y="8" class="legend-text">C++ <tspan class="legend-pct">14.3%</tspan></text>
+          <text x="14" y="8" class="legend-text">C++ <tspan class="legend-pct">0.7%</tspan></text>
         </g>
       
-        <g transform="translate(337.0, 520)">
+        <g transform="translate(510.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#663399" />
-          <text x="14" y="8" class="legend-text">CSS <tspan class="legend-pct">4.4%</tspan></text>
+          <text x="14" y="8" class="legend-text">CSS <tspan class="legend-pct">0.2%</tspan></text>
         </g>
       
 
