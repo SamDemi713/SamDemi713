@@ -349,7 +349,7 @@
         <!-- Commits Pill -->
         <rect x="88" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
         <text x="128" y="16" text-anchor="middle" class="metric-label">COMMITS</text>
-        <text x="128" y="30" text-anchor="middle" class="metric-val">⚡ 235</text>
+        <text x="128" y="30" text-anchor="middle" class="metric-val">⚡ 236</text>
 
         <!-- Forks Pill -->
         <rect x="176" y="0" width="76" height="36" rx="8" class="metric-pill-bg" />
@@ -507,16 +507,16 @@
       <g class="planet-nodes">
         <g class="">
           <g transform="translate(528.29, 313.1)">
-            <circle cx="0" cy="0" r="14.2" fill="none" stroke="#DA5B0B" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
-            <circle cx="0" cy="0" r="10.2" fill="#DA5B0B" opacity="0.25" filter="url(#stellar-glow)" />
-            <circle cx="0" cy="0" r="8.2" fill="#DA5B0B" />
-            <circle cx="0" cy="0" r="2.8699999999999997" fill="#FFFFFF" opacity="0.6" />
+            
+            <circle cx="0" cy="0" r="9.5" fill="#DA5B0B" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="7.5" fill="#DA5B0B" />
+            <circle cx="0" cy="0" r="2.625" fill="#FFFFFF" opacity="0.6" />
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(542.3, 324.0)">
+          <g transform="translate(541.6, 323.7)">
             <text
               x="0"
               y="0"
@@ -634,7 +634,7 @@
       <!-- Octo-Orbit Brand / Telemetry Timestamp on the right -->
       <g transform="translate(868, 524)">
         <text x="0" y="0" text-anchor="end" class="watermark-text">
-          ✦ github-profile-orbit • 2026-12-17
+          ✦ github-profile-orbit • 2026-12-18
         </text>
       </g>
     </g>
